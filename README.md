@@ -1,3 +1,22 @@
+<!-- berkedrms:start -->
+# Corevia Game Studio
+
+**A game-studio structure for Claude Code, with 49 agents and 72 skills.**
+
+Oyun geliştirirken kullandığım stüdyo yapısı.
+
+| | |
+|---|---|
+| **Maintained here by** | [Berke Durmuş](https://github.com/Berkedrms), Full Stack Developer |
+| **What I use it for** | Keeping design, code and QA separate while I work on games. |
+| **Built on** | [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) by Donchitos |
+| **License** | MIT, see [LICENSE](LICENSE) |
+
+The original project's documentation follows.
+
+---
+<!-- berkedrms:end -->
+
 <p align="center">
   <h1 align="center">Claude Code Game Studios</h1>
   <p align="center">
